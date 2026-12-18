@@ -1,6 +1,6 @@
 {
 	"name": "vault-flag",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Give each vault a name, an emoji and a color, shown in a bar across the top of every window.",
 	"main": "main.js",
 	"private": true,
