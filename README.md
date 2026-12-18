@@ -36,13 +36,13 @@ Vault Flag stores its settings as one table keyed by vault name. Every vault rec
 
 ## Install
 
-Until Vault Flag is listed under Community plugins:
+Vault Flag is listed in the [community directory](https://community.obsidian.md/plugins/vault-flag), so you can install it from inside Obsidian:
 
-1. Download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/felix-reiners/obsidian-vault-flag/releases/latest).
-2. Put them in `<your vault>/.obsidian/plugins/vault-flag/`.
-3. Enable Vault Flag under Settings → Community plugins.
+1. Open Settings → Community plugins and select Browse.
+2. Search for "Vault Flag" and select Install.
+3. Select Enable.
 
-You can also install it with [BRAT](https://github.com/TfTHacker/obsidian42-brat) by adding `felix-reiners/obsidian-vault-flag`.
+If you prefer to install by hand, download `main.js`, `manifest.json` and `styles.css` from the [latest release](https://github.com/felix-reiners/obsidian-vault-flag/releases/latest) into `<your vault>/.obsidian/plugins/vault-flag/`. Since 0.1.1 the release files carry GitHub build attestations, so you can check them with `gh attestation verify main.js --repo felix-reiners/obsidian-vault-flag`.
 
 ## Compatibility
 
