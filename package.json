@@ -1,0 +1,15 @@
+{
+	"name": "vault-flag",
+	"version": "0.1.1",
+	"description": "Give each vault a name, an emoji and a color, shown in a bar across the top of every window.",
+	"main": "main.js",
+	"private": true,
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/felix-reiners/obsidian-vault-flag.git"
+	},
+	"scripts": {
+		"build": "node -e \"require('fs').accessSync('main.js')\""
+	}
+}
