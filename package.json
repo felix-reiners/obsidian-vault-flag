@@ -10,6 +10,6 @@
 		"url": "git+https://github.com/felix-reiners/obsidian-vault-flag.git"
 	},
 	"scripts": {
-		"build": "node -e \"require('fs').accessSync('main.js')\""
+		"build": "node -e \"require('fs').copyFileSync('src/main.js', 'main.js')\""
 	}
 }
